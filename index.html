@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff0f5">
+  <title>Happy 4 Months, Bittu! ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+      --bg-color: #fff0f5;
+      --primary-pink: #ff6b8b;
+      --soft-pink: #ffc2d1;
+      --text-dark: #4a3f43;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      min-height: 100vh;
+      min-height: 100svh;
+      margin: 0;
+      padding: clamp(16px, 4vw, 32px);
+      display: grid;
+      place-items: center;
+      overflow-x: hidden;
+      color: var(--text-dark);
+      font-family: "Nunito", sans-serif;
+      background-color: var(--bg-color);
+      background-image: radial-gradient(var(--soft-pink) 1.5px, transparent 1.5px);
+      background-size: 25px 25px;
+    }
+
+    .container {
+      width: min(100%, 520px);
+      padding: clamp(22px, 6vw, 36px);
+      text-align: center;
+      background: #fff;
+      border: 4px solid var(--soft-pink);
+      border-radius: 30px;
+      box-shadow: 0 15px 35px rgb(255 107 139 / 20%);
+    }
+
+    h1, .voice-title, .signature, .love-btn { font-family: "Fredoka", sans-serif; }
+
+    h1 {
+      margin: 0 0 6px;
+      color: var(--primary-pink);
+      font-size: clamp(1.7rem, 6vw, 2.2rem);
+      line-height: 1.15;
+    }
+
+    .subtitle {
+      margin: 0 0 20px;
+      color: #88747a;
+      font-size: 1.1rem;
+      font-weight: 700;
+    }
+
+    .character-box {
+      width: min(220px, 70vw);
+      aspect-ratio: 1;
+      margin: 20px auto;
+      padding: 14px;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      background: #fff8fa;
+      border: 2px dashed var(--primary-pink);
+      border-radius: 20px;
+    }
+
+    .character-box img {
+      width: 100%;
+      height: 100%;
+      border-radius: 14px;
+      object-fit: contain;
+    }
+
+    .image-helper { color: var(--primary-pink); font-size: 0.9rem; }
+
+    .voice-note-card {
+      margin: 24px 0;
+      padding: 20px;
+      background: linear-gradient(135deg, #ffe5ec, #ffc2d1);
+      border-radius: 20px;
+    }
+
+    .voice-title { margin-bottom: 12px; font-size: 1.1rem; }
+    audio { display: block; width: 100%; min-width: 0; height: 42px; }
+
+    .message-box {
+      margin-top: 20px;
+      padding: 20px;
+      background: #fffafb;
+      border: 1px solid #ffe5ec;
+      border-radius: 18px;
+      font-size: 1rem;
+      line-height: 1.65;
+    }
+
+    .message-box p { margin: 0; }
+    .signature { margin-top: 15px; color: var(--primary-pink); font-size: 1.2rem; }
+
+    .love-btn {
+      margin-top: 20px;
+      padding: 12px 24px;
+      color: #fff;
+      background: var(--primary-pink);
+      border: 0;
+      border-radius: 50px;
+      box-shadow: 0 5px 15px rgb(255 107 139 / 35%);
+      font-size: 1.05rem;
+      cursor: pointer;
+      transition: transform 180ms ease, box-shadow 180ms ease;
+    }
+
+    .love-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 18px rgb(255 107 139 / 40%); }
+    .love-btn:focus-visible { outline: 3px solid var(--text-dark); outline-offset: 4px; }
+
+    .floating-heart {
+      position: fixed;
+      bottom: 0;
+      z-index: 999;
+      pointer-events: none;
+      font-size: 24px;
+      animation: float-up 3s ease-in forwards;
+    }
+
+    @keyframes float-up {
+      to { opacity: 0; transform: translateY(-100vh) scale(1.5); }
+    }
+
+    @media (max-width: 380px) {
+      .voice-note-card, .message-box { padding: 16px; }
+      .love-btn { max-width: 100%; padding-inline: 18px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <h1>Happy 4 Months, Bittu! 🐼🐻</h1>
+    <p class="subtitle">Rishu ❤️ Sunandani</p>
+
+    <div class="character-box">
+      <img src="dudu-bubu.gif" alt="Cute Dudu and Bubu hugging"
+        onerror="this.hidden = true; document.getElementById('img-helper').hidden = false">
+      <p class="image-helper" id="img-helper" hidden>
+        Add your Dudu &amp; Bubu GIF as <strong>dudu-bubu.gif</strong> to this repository.
+      </p>
+    </div>
+
+    <section class="voice-note-card" aria-label="Voice note">
+      <div class="voice-title">🎙️ Sunandani's Voice Note For You, Bittu</div>
+      <audio controls preload="metadata">
+        <source src="Standard_recording_5_c-tKCo.mp3" type="audio/mpeg">
+        Your browser does not support the audio player.
+      </audio>
+    </section>
+
+    <section class="message-box" aria-label="Love letter">
+      <p>Happy 4-month anniversary, my Bittu! Meeting you is truly the best thing that ever happened to me. You are the most important person in my life, and every single day with you feels just as cute as Dudu and Bubu. I love you so, so, so much!</p>
+      <div class="signature">Forever yours,<br>Sunandani 💖</div>
+    </section>
+
+    <button class="love-btn" id="love-btn" type="button">Tap for Hugs &amp; Kisses 💕</button>
+  </main>
+
+  <script>
+    const button = document.getElementById("love-btn");
+    const emojis = ["❤️", "💖", "🐻", "🐼", "💕", "🥰"];
+
+    button.addEventListener("click", () => {
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+      for (let i = 0; i < 15; i++) {
+        const heart = document.createElement("span");
+        heart.className = "floating-heart";
+        heart.setAttribute("aria-hidden", "true");
+        heart.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+        heart.style.left = `${Math.random() * 100}vw`;
+        heart.style.animationDuration = `${Math.random() * 2 + 2}s`;
+        document.body.appendChild(heart);
+        heart.addEventListener("animationend", () => heart.remove(), { once: true });
+      }
+    });
+  </script>
+</body>
+</html>
